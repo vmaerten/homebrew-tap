@@ -1,6 +1,6 @@
 cask "wye" do
-  version "0.1.0"
-  sha256 "1794b6b09f3c77855b6e423256a1ea5a2a9961f03b4682974b81dd8ec8c3c627"
+  version "0.2.0"
+  sha256 "7f94c63edff2fb72195ee1a88a4b9c5bb12b4295710683c050b1f56f0f3f45a6"
 
   url "https://github.com/vmaerten/wye/releases/download/v#{version}/wye_#{version}_darwin_arm64.zip"
   name "Wye"
@@ -11,6 +11,7 @@ cask "wye" do
   depends_on macos: :sequoia
 
   app "Wye.app"
+  binary "#{appdir}/Wye.app/Contents/MacOS/wye"
 
   # Self-signed, not notarised: without this, Gatekeeper blocks the first launch.
   postflight_steps do
