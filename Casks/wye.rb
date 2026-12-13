@@ -1,6 +1,6 @@
 cask "wye" do
-  version "0.3.0"
-  sha256 "b39bac652bfbb1d63727d56f7d9889de8cdfd24116d5df3ef4306d97f9a34251"
+  version "0.3.1"
+  sha256 "9782d35138fb95e10bad4f135f33a8b0fc10f5748ec6554fe6a075c58379e213"
 
   url "https://github.com/vmaerten/wye/releases/download/v#{version}/wye_#{version}_darwin_arm64.zip"
   name "Wye"
