@@ -1,6 +1,6 @@
 cask "diffdesk" do
-  version "1.1.0"
-  sha256 "d33d7a738a90372e48f694a305e8761f1e04240ece03ae10d14dc20701d4fb6b"
+  version "1.1.1"
+  sha256 "2ba8fe867edbfed0048b10c036cda40444ddf653d466f5e767a49cd064bd0c11"
 
   url "https://github.com/vmaerten/diffdesk/releases/download/v#{version}/diffdesk_#{version}_darwin_arm64.zip"
   name "Diffdesk"
